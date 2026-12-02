@@ -4,7 +4,7 @@
 
 - Họ và tên: Nguyễn Đình Vũ Hải
 - MSSV: 2A202603820
-- Lớp: L3L4
+- Lớp: L3L4 - Track 2
 - Repo bài nộp: https://github.com/HaiVuuu/K5-L3L4-Track2-DAY18-NguyenDinhVuHai-2A202603820-Data-Pipelines.git
 - Commit được nộp: *(cập nhật sau khi commit & push bản cuối; commit gốc trước khi làm bài: `a48b062`)*
 - Python, hệ điều hành và phiên bản dependency thực tế: Python `3.11.9`, Windows (`Windows-10-10.0.26300-SP0`), `pytest==8.4.2`
